@@ -13,3 +13,4 @@ Shell activation (`eval "$(mise activate zsh)"`) lives in `.zshrc`.
 
 ## Tools
 - beads (`bd`), installed from GitHub releases via `github:steveyegge/beads`
+- OpenSpec (`openspec`), installed from npm via `npm:@fission-ai/openspec`
