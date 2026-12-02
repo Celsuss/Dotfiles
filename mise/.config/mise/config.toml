@@ -1,0 +1,10 @@
+# Global mise config (~/.config/mise/config.toml).
+# Tools listed here are available in every directory; a project's own
+# mise.toml overrides these per-repo.
+#
+# After editing: `mise install` to fetch anything missing.
+
+[tools]
+# beads (`bd`) - git-backed issue tracker for coding agents.
+# Not in the mise registry, so pull prebuilt binaries from GitHub releases.
+"github:steveyegge/beads" = "latest"

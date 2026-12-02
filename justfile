@@ -1,6 +1,6 @@
 # Packages linked by the *-all recipes (the active setup on this machine).
 # Every package directory is also available as a module, e.g. `just kitty::stow`.
-packages := "zsh-starship-antidote git jj spacemacs kitty k9s btop hyprland hyprlock hyprpaper rofi waybar quickshell mpd rmpc opencode qutebrowser"
+packages := "zsh-starship-antidote git jj spacemacs kitty k9s btop hyprland hyprlock hyprpaper rofi waybar quickshell mpd rmpc opencode qutebrowser mise"
 
 mod alacritty
 mod btop
@@ -16,6 +16,7 @@ mod jj
 mod k9s
 mod kitty
 mod lxappearance
+mod mise
 mod mpd
 mod oh-my-zsh
 mod opencode
