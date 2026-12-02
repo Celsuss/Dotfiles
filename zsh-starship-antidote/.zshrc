@@ -117,3 +117,15 @@ if [[ -z "$INSIDE_EMACS" && -z "$ZELLIJ" ]]; then
     eval "$(zellij setup --generate-auto-start zsh)"
 fi
 fastfetch
+
+# --- Mise ---
+eval "$(mise activate zsh)"
+
+alias claude-mem='bun "/home/celsuss/.claude/plugins/cache/thedotmack/claude-mem/10.5.5/scripts/worker-service.cjs"'
+
+# bun completions
+[ -s "/home/celsuss/.bun/_bun" ] && source "/home/celsuss/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"

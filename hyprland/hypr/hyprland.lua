@@ -106,6 +106,13 @@ hl.config({
         force_default_wallpaper = 0,
         disable_hyprland_logo   = false,
     },
+
+    render = {
+        -- Don't switch the monitor to HDR when a fullscreen app (e.g. YouTube
+        -- in Vivaldi) requests it: the HDMI modeset blacks out the screen and
+        -- the display isn't in 10-bit mode, so HDR can't work anyway.
+        cm_auto_hdr = 0,
+    },
 })
 
 --------------------
